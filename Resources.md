@@ -17,7 +17,7 @@
 <p class="p6"><span class="s3">The 971 team maintains some resource pages for its team members and others in the FRC and robotics community.</span></p>
 <h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; color: #000000; -webkit-text-stroke: #000000"><span class="s3"><b>Team Documents &amp; Media</b></span></h2>
 <ul class="ul1">
-  <li class="li3"><span class="s5"><a href="971/wiki/Team-Documents"><span class="s6">Team Documents</span></a></span><span class="s3"> - every 971 team member, parent, and mentor will benefit from reading through this page to find out how the team is run and how we build our robots.  Others might find the robots section useful.</span></li>
+  <li class="li3"><span class="s5"><a href="/Team-Documents"><span class="s6">Team Documents</span></a></span><span class="s3"> - every 971 team member, parent, and mentor will benefit from reading through this page to find out how the team is run and how we build our robots.  Others might find the robots section useful.</span></li>
   <li class="li3"><span class="s5"><a href="file:///Users/leonardspeiser/Downloads/us.sitesucker.mac.sitesucker/frc971.org/photos.html"><span class="s6">Team Photos</span></a></span><span class="s3"> - Links to all of our photo albums back to 2004.</span></li>
   <li class="li3"><span class="s5"><a href="file:///Users/leonardspeiser/Downloads/us.sitesucker.mac.sitesucker/frc971.org/videos.html"><span class="s6">Team Videos</span></a></span><span class="s3"> - Videos going back to the 2017 season.  There are more video links in the <a href="file:///Users/leonardspeiser/Downloads/us.sitesucker.mac.sitesucker/frc971.org/content/team-documents.html"><span class="s7">Team Documents</span></a> page.</span></li>
 </ul>
