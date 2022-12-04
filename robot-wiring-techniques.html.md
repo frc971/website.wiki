@@ -61,5 +61,3 @@ Notice how the crimps on the speed controllers all have heat shrink tubing to pr
 </div>
   </div>
     </div>
-    
-    </div></div>
