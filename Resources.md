@@ -1,32 +1,3 @@
-
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
-<head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2299">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0000e9; -webkit-text-stroke: #0000e9}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #000000; -webkit-text-stroke: #000000}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #000000; -webkit-text-stroke: #000000; min-height: 14.0px}
-    p.p6 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #000000; -webkit-text-stroke: #000000}
-    li.li1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0000e9; -webkit-text-stroke: #0000e9}
-    li.li3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #000000; -webkit-text-stroke: #000000}
-    li.li7 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 20.0px; font: 13.0px Times; color: #000000; -webkit-text-stroke: #000000}
-    span.s1 {text-decoration: underline ; font-kerning: none}
-    span.s2 {font-kerning: none; color: #000000; -webkit-text-stroke: 0px #000000}
-    span.s3 {font-kerning: none}
-    span.s4 {-webkit-text-stroke: 0px #000000}
-    span.s5 {color: #0000e9; -webkit-text-stroke: 0px #000000}
-    span.s6 {text-decoration: underline ; font-kerning: none; -webkit-text-stroke: 0px #0000e9}
-    span.s7 {font: 13.0px Times; text-decoration: underline ; font-kerning: none}
-    span.s8 {font: 13.0px Times; text-decoration: underline ; font-kerning: none; -webkit-text-stroke: 0px #0000e9}
-    span.s9 {font-kerning: none; color: #0000e9; -webkit-text-stroke: 0px #0000e9}
-    ul.ul1 {list-style-type: disc}
-  </style>
-</head>
 <body>
 <p class="p1"><span class="s1">Skip to main content</span><span class="s2"><span class="Apple-converted-space"> </span></span></p>
 <p class="p1"><span class="s3"><a href="file:///Users/leonardspeiser/Downloads/us.sitesucker.mac.sitesucker/frc971.org/index.html"><span class="s1"><span class="Apple-converted-space"> </span></span></a></span></p>
