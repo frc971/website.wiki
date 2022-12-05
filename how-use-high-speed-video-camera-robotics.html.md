@@ -69,7 +69,8 @@
 <h2>Measure Mechanism Speed</h2>
 <p>Our Frisbee intake and hopper are designed to pick up two side-by-side Frisbees then rapidly queue and pass them on to the shooter mechanism. It avoids jamming by keeping the Frisbees from contacting each other in the hopper:
 
-<br><iframe width="420" height="315" src="http://www.youtube.com/embed/-ymu2DEwGHc?rel=0" frameborder="0" allowfullscreen></iframe>
+<a href="http://www.youtube.com/embed/-ymu2DEwGHc?rel=0">3 Helical Frisbee Hopper Test</a>
+<br>
 
 <p>At 120 fps recording and 30 fps playback, you get a 4x slow motion view of the mechanism in action. So divide the 4 second playback time by 4 to compute how long it takes for a Frisbee to enter the mechanism and get through the hopper.
 
