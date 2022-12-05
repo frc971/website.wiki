@@ -1,10 +1,4 @@
-  <div class="content">
-    <div class="field field-name-body field-type-text-with-summary field-label-hidden"><div class="field-items"><div class="field-item even"><p>This severely abused pinion gear from 2010 971 robot drive train shows what happens when a gear is loaded too highly.  The four pinion gears in this drive train wore to near failure very quickly.  Here is a <a href="http://www.youtube.com/watch?v=0X27bojZ26k">competition video</a> of the robot that the gear came out of.  The gears were undersized relative to the load put on them.</p> <p>Click images for full size.</p><p><a title="Full size image" href="http://lh5.ggpht.com/_frmLndasViA/TNdytkdXjBI/AAAAAAAAMG0/-7BtIR7-Sz4/IMG_4856.jpg" target="_blank"><div class="media media-element-container media-preview"><div id="file-15" class="file file-image file-image-jpeg">
-
-        <h2 class="element-invisible"><a href="../file/15.html">IMG_4856.jpg</a></h2>
-    
-  
-  <div class="content">
+<div class="content">
     <span id="styles-1-0" class="styles file-styles square_thumbnail">  <a href="https://frc971.org/media/15"><img width="180" height="180" id="1" src="../sites/default/files/styles/square_thumbnail/public/IMG_4856%EF%B9%96itok=0fSi7NAP.jpg" alt="Abused pinion gear example" title="" /></a></span>  </div>
 
   
