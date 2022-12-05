@@ -15,16 +15,16 @@
 <p>Let's start with some examples from the FRC 2013 season ("Ultimate Ascent").
 
 <p>Frisbee launch and flight from a circular shooter prototype (120 fps):
-<a href="http://www.youtube.com/embed/myBpNC7xg84?rel=0">Circular Shooter Flight</a>
+<a href="http://www.youtube.com/embed/myBpNC7xg84?rel=0">Circular Shooter Flight 24</a>
 <br>
 
 <!--break-->
 
 <p>Measuring a circular shooter prototype (1000 fps):
-<br><iframe width="560" height="315" src="http://www.youtube.com/embed/Q6OMCkT2XNw?rel=0" frameborder="0" allowfullscreen></iframe>
+<a href="http://www.youtube.com/embed/Q6OMCkT2XNw?rel=0">Circular Shooter Flight 21</a><br>
 
 <p>Measuring a two-stage linear shooter prototype (1000 fps):
-<br><iframe width="560" height="315" src="http://www.youtube.com/embed/G2vnKWs_a6Q?rel=0" frameborder="0" allowfullscreen></iframe>
+<a href="http://www.youtube.com/embed/G2vnKWs_a6Q?rel=0">Linear Shooter Test 5</a><br>
 
 <p>By single-stepping through this 1000 fps video, you can measure how fast the Frisbee moves. (The lines on the backboard are 1" apart and the frames are 1 msec apart.)
 
@@ -44,10 +44,12 @@
 
 <h2>Check Quality</h2>
 <p>Here we are, checking the Frisbee liftoff from a circular shooter prototype (480 fps):
-<br><iframe width="420" height="315" src="http://www.youtube.com/embed/eH-YYHz0OGo?rel=0" frameborder="0" allowfullscreen></iframe>
+<a href="http://www.youtube.com/embed/eH-YYHz0OGo?rel=0">Circular Shooter Liftoff Test 21</a>
+<br>
 
 <p>That's a nice, level liftoff. In comparison, the Frisbees wobbled terribly coming off our linear shooter prototype:
-<br><iframe width="420" height="315" src="http://www.youtube.com/embed/sLn2lnzDiQA?rel=0" frameborder="0" allowfullscreen></iframe>
+<a href="http://www.youtube.com/embed/sLn2lnzDiQA?rel=0">3 Linear Shooter Liftoff Tests</a>
+<br>
 
 <p>That may be because the Frisbee expands after being squeezed between the tire and the fence.
 
