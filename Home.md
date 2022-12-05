@@ -1,4 +1,4 @@
-Welcome to the old 971 website. Moved over December 2022.
+Welcome to the 971 wiki. Moved over from old website December 2022.
 
 [Resources Home](../wiki/resources-map.html)<br>
 [Team Documents](../wiki/team-documents.html)<br>
