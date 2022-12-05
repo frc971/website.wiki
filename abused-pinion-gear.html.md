@@ -1,5 +1,5 @@
 <div class="content">
-    <span id="styles-1-0" class="styles file-styles square_thumbnail">  <a href="https://static.wixstatic.com/media/00c1f8_dd144cd2ea0b4a7ea06e8f101f47c841~mv2.jpeg"><img width="180" height="180" id="1" src="../sites/default/files/styles/square_thumbnail/public/IMG_4856%EF%B9%96itok=0fSi7NAP.jpg" alt="Abused pinion gear example" title="" /></a></span>  </div>
+    <span id="styles-1-0" class="styles file-styles square_thumbnail">  <a href="https://static.wixstatic.com/media/00c1f8_dd144cd2ea0b4a7ea06e8f101f47c841~mv2.jpeg"><img width="180" height="180" id="1" src="https://static.wixstatic.com/media/00c1f8_dd144cd2ea0b4a7ea06e8f101f47c841~mv2.jpeg" alt="Abused pinion gear example" title="" /></a></span>  </div>
 
   
 </div>
