@@ -1,22 +1,4 @@
 
-<div id="content"><div class="wrap">
-    
-    <div class="section primary">
-                <h1 class="title">
-            Tool Purchase Suggestions        </h1>
-        
-                <menu class="tabs">
-                    </menu>
-        
-        
-        
-          <div class="region region-content">
-    <div id="block-system-main" class="block block-system">
-
-    
-  <div class="content">
-    <div id="node-34" class="node node-page clearfix">
-
   
       
   
