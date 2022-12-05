@@ -15,7 +15,8 @@
 <p>Let's start with some examples from the FRC 2013 season ("Ultimate Ascent").
 
 <p>Frisbee launch and flight from a circular shooter prototype (120 fps):
-<br><iframe width="420" height="315" src="http://www.youtube.com/embed/myBpNC7xg84?rel=0" frameborder="0" allowfullscreen></iframe>
+<a href="http://www.youtube.com/embed/myBpNC7xg84?rel=0">Circular Shooter Flight</a>
+<br>
 
 <!--break-->
 
