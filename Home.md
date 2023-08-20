@@ -11,6 +11,7 @@ Onboarding<br>
 * [orientation](https://github.com/frc971/website/wiki/orientation.html.md).<br>
 * [permission-slip](https://github.com/frc971/website/wiki/permission-slip.html.md).<br>
 * [TeamRulesAndExpectations](https://github.com/frc971/website/wiki/TeamRulesAndExpectations.html.md).<br>
+* [team-documents](https://github.com/frc971/website/wiki/team-documents.html.md).<br>
 
 Training<br>
 * [electrical-safety-training](https://github.com/frc971/website/wiki/electrical-safety-training.html.md).<br>
