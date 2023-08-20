@@ -6,9 +6,9 @@ Volunteers<br>
 * [volunteering-help](Volunteers/volunteering-help.html.md).<br>
 
 Onboarding<br>
-[orientation](Onboarding/orientation.html.md).<br>
-[permission-slip](Onboarding/permission-slip.html.md).<br>
-[TeamRulesAndExpectations](Onboarding/TeamRulesAndExpectations.html.md).<br>
+* [orientation](Onboarding/orientation.html.md).<br>
+* [permission-slip](Onboarding/permission-slip.html.md).<br>
+* [TeamRulesAndExpectations](Onboarding/TeamRulesAndExpectations.html.md).<br>
 
 Training<br>
 * [electrical-safety-training](Training/electrical-safety-training.html.md).<br>
@@ -35,6 +35,6 @@ Software<br>
 * [Software 2019](Software/2019-software.html.md).<br>
 
 Procedures<br>
-[how-get-reimbursed](Procedures/how-get-reimbursed.html.md).<br>
-[ordering-procedures](Procedures/ordering-procedures.html.md).<br>
-[purchase-ordering-and-logging-procedure](Procedures/purchase-ordering-and-logging-procedure.html.md).<br>
+* [how-get-reimbursed](Procedures/how-get-reimbursed.html.md).<br>
+* [ordering-procedures](Procedures/ordering-procedures.html.md).<br>
+* [purchase-ordering-and-logging-procedure](Procedures/purchase-ordering-and-logging-procedure.html.md).<br>
