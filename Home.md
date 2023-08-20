@@ -1,7 +1,5 @@
 Welcome to the 971 wiki. These pages moved over from old website December 2022.</br>Some information is obsolete or outdated. Please use the new website [frc971.org](https://frc971.org) or [contact us](https://www.frc971.org/contact).
 
-[team-documents](../wiki/team-documents.html.md)
-
 Volunteers<br>
 * [adult-supervision-responsibilities](Volunteers/adult-supervision-responsibilities.html.md).<br>
 * [fingerprinting](Volunteers/fingerprinting.html.md).<br>
