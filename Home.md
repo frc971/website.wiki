@@ -3,5 +3,5 @@ Welcome to the 971 wiki. These pages moved over from old website December 2022.<
 [Onboarding](../wiki/Onboarding/index.html.md)<br>
 [Procedures](../wiki/Procedures/index.md)<br>
 [Software](../wiki/Software/index.md)<br>
-[Training](../wiki/Training/index.md)<br>
+[Training](../wiki/Training/Training.md)<br>
 [Volunteers](../wiki/Volunteers/index.md)<br>
