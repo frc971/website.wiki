@@ -1,6 +1,4 @@
-Welcome to the 971 wiki. These pages moved over from old website December 2022.<br>
-Some information is obsolete or outdated. Please use the new website [frc971.org](https://frc971.org) or [contact us](https://www.frc971.org/contact).
-
+Training
 [electrical-safety-training](Training/electrical-safety-training.html.md).<br>
 [electrical](Training/electrical.html.md).<br>
 [getting-started-c-and-frc-programming](Training/getting-started-c-and-frc-programming.html.md).<br>
